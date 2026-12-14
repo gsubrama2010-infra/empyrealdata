@@ -580,6 +580,12 @@ body {
   flex-wrap: wrap;
   align-items: center;
 }
+.closing .closing-address {
+  font-size: 0.95rem;
+  color: var(--slate-light);
+  margin: 32px auto 0;
+  font-style: normal;
+}
 .closing-email {
   color: var(--navy);
   text-decoration: none;
@@ -596,11 +602,13 @@ body {
 }
 .footer-inner {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-columns: 2fr 1fr 1fr 1.3fr;
   gap: 48px;
   margin-bottom: 48px;
 }
+@media (max-width: 1024px) { .footer-inner { grid-template-columns: 1fr 1fr 1fr; } .footer-brand { grid-column: 1 / -1; } }
 @media (max-width: 768px) { .footer-inner { grid-template-columns: 1fr; gap: 32px; } }
+.footer address { font-style: normal; line-height: 1.6; }
 .footer-brand .nav-logo {
   display: inline-block;
   margin-bottom: 16px;
@@ -878,6 +886,7 @@ body {
       <a href="mailto:hello@empyrealdata.com" class="btn-primary" style="background: var(--navy); color: var(--white);">Book a call</a>
       <a href="mailto:hello@empyrealdata.com" class="closing-email">hello@empyrealdata.com</a>
     </div>
+    <p class="closing-address">Office: 140 Finchdene Square, Unit 11, Scarborough, ON M1X 1B1</p>
   </div>
 </section>
 
@@ -910,6 +919,12 @@ body {
           <li><a href="mailto:hello@empyrealdata.com">hello@empyrealdata.com</a></li>
           <li><a href="#">LinkedIn</a></li>
         </ul>
+      </div>
+      <div>
+        <h4>Office</h4>
+        <address>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=140+Finchdene+Square+Unit+11+Scarborough+ON+M1X+1B1" target="_blank" rel="noopener">140 Finchdene Square, Unit 11<br>Scarborough, ON M1X 1B1</a>
+        </address>
       </div>
     </div>
     <div class="footer-bottom">
